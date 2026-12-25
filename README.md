@@ -10,7 +10,11 @@ I studied Spanish, then behavioural science, and these days I spend most of my t
 - **Thermal-tracking ground robot** — finds a person with a thermal camera and keeps its distance with time-of-flight sensors. [Video](https://muurrphy.github.io/desktop-robot-murphy-demo/?project=ground)
 - **Underwater robot** — in progress.
 
-## Open source
+## Source code for noncommercial use
+
+The current code in the projects below uses [PolyForm Noncommercial 1.0.0](https://polyformproject.org/licenses/noncommercial/1.0.0). See each repository for scope and exceptions.
+
+以下项目的当前源码采用非商业许可。超出许可范围的商用须另行取得书面授权。演示视频和角色形象单独保留权利。
 
 - [Bibliothecary](https://github.com/Muurrphy/bibliothecary) — a personal librarian for books, articles and papers, with Telegram, voice discussion, saved reading progress and source-linked notes. [Video](https://muurrphy.github.io/desktop-robot-murphy-demo/?project=margin)
 - [Bipu](https://github.com/Muurrphy/bipu) — an SO-101 robot pet powered by Jev, with Telegram input, eight recorded motions, electronic calls and choreography tools. [Videos](https://muurrphy.github.io/desktop-robot-murphy-demo/expressions/)
